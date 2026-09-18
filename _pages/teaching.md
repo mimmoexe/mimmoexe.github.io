@@ -33,6 +33,14 @@ author_profile: true
 
 {% include toc %}
 
+## A.A. 2026–2027
+
+### Corsi di Laurea
+
+- [Metodologie statistiche per l'analisi e la gestione del rischio](https://www.unimercatorum.it/programma/0312509SECSS06)  
+  CdLM in Ingegneria Gestionale (LM-31) ed Ingegneria Industriale e dell'Innovazione (LM-33), Universitas Mercatorum  
+  9 CFU – SSD: STAT-04/A
+
 ## A.A. 2025–2026
 
 ### Corsi di Laurea
