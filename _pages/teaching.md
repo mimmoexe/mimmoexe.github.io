@@ -37,6 +37,10 @@ author_profile: true
 
 ### Corsi di Laurea
 
+- Statistical Learning  
+  CdLM in Innovazione Digitale e Comunicazione (LM-91), Università di Foggia  
+  8 CFU – SSD: STAT-01/A
+
 - [Metodologie statistiche per l'analisi e la gestione del rischio](https://www.unimercatorum.it/programma/0312509SECSS06)  
   CdLM in Ingegneria Gestionale (LM-31) ed Ingegneria Industriale e dell'Innovazione (LM-33), Universitas Mercatorum  
   9 CFU – SSD: STAT-04/A
